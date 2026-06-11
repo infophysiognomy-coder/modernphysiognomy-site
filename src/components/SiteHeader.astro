@@ -1,0 +1,20 @@
+---
+// コラムページ用のヘッダーとフッター。トップページと同じ見た目です。
+// コラムは下層ページなので、CONCEPT等のリンクはトップ（/#concept）に戻る形にしています。
+---
+<header class="border-b border-line bg-ivory/95 backdrop-blur-md">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8 lg:px-12">
+    <a href="/" class="flex flex-col leading-none">
+      <span class="font-display text-xl tracking-wide2 text-ink sm:text-2xl">Modern Physiognomy</span>
+      <span class="mt-1 text-[10px] tracking-luxe text-taupe">現 代 観 相 学</span>
+    </a>
+    <nav class="hidden items-center gap-9 text-xs tracking-wide2 text-taupe md:flex">
+      <a href="/#concept" class="link-underline pb-1">CONCEPT</a>
+      <a href="/#reading" class="link-underline pb-1">READING</a>
+      <a href="/#about" class="link-underline pb-1">ABOUT</a>
+      <a href="/column" class="link-underline pb-1 text-ink">COLUMN</a>
+      <a href="/#contact" class="btn-ink rounded-full border border-ink px-6 py-2.5 text-ink">CONTACT</a>
+    </nav>
+    <a href="/column" class="text-xs tracking-wide2 text-ink md:hidden">COLUMN</a>
+  </div>
+</header>
